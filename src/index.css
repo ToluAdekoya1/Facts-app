@@ -1,0 +1,21 @@
+@import "tailwindcss";
+.btn-primary {
+  @apply bg-violet-500 text-white text-2xl 
+            p-4 m-4 rounded-xl
+           hover:scale-105 active:scale-95 transition-transform duration-200;
+}
+@utility slide-left { /*slide-left is what we're using in the tsx*/
+  animation: slideLeft 0.3s ease forwards;
+}
+
+@utility slide-right {
+  animation: slideRight 0.3s ease forwards;
+}
+
+@keyframes slideLeft {
+  to { opacity: 0; transform: translateX(-120px); }
+}
+
+@keyframes slideRight {
+  to { opacity: 0; transform: translateX(120px); }
+}
